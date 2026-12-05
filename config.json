@@ -9,7 +9,7 @@
     "native_off": true
   },
   "energy": {
-    "regen_minutes": 10,
+    "regen_minutes": 5,
     "cap": 5,
     "cost_per_round": 1,
     "ad_valve_max_per_day": 3
