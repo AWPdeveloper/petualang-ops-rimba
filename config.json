@@ -5,7 +5,8 @@
     "banner_unit": "ca-app-pub-5701352648827826/7523445296",
     "interstitial_every_rounds": 6,
     "interstitial_max_per_day": 4,
-    "rewarded_optional_every_rounds": 3
+    "rewarded_optional_every_rounds": 3,
+    "native_off": true
   },
   "energy": {
     "regen_minutes": 10,
