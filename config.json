@@ -19,7 +19,7 @@
     "message": ""
   },
   "force_update": {
-    "active": true,
+    "active": false,
     "min_version": "19.27",
     "link_active": true,
     "url": "https://play.google.com/store/apps/details?id=id.arena.petualanghewan"
