@@ -6,7 +6,7 @@
     "interstitial_every_rounds": 6,
     "interstitial_max_per_day": 4,
     "rewarded_optional_every_rounds": 3,
-    "native_off": false
+    "native_off": true
   },
   "energy": {
     "regen_minutes": 5,
