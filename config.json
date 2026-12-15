@@ -46,14 +46,6 @@
   "rate_url": "https://play.google.com/store/apps/details?id=id.arena.petualanghewan&showAllReviews=true",
   "house": [
     {
-      "e": "🐯",
-      "t": "Petualang Hewan: Jaring Juara!",
-      "s": "Game anak 4+ offline: jaring hewan hutan, kumpul skin megah, rebut Mahkota Juara.",
-      "cta": "Lihat di Play Store",
-      "url": "https://play.google.com/store/apps/details?id=id.arena.petualanghewan",
-      "kind": "text"
-    },
-    {
       "e": "📝",
       "t": "Try Out CPNS 2027 Terbaru",
       "s": "110 soal TWK, TIU, TKP dengan rapor dan papan peringkat. Aplikasi latihan independen, bukan instansi resmi.",
@@ -61,6 +53,13 @@
       "url": "https://play.google.com/store/apps/details?id=com.tryoutcpns.app",
       "media": "https://raw.githubusercontent.com/AWPdeveloper/petualang-ops-rimba/main/img/cpns-icon.jpg",
       "kind": "image"
+    },
+    {
+      "e": "⭐",
+      "t": "Suka hutan ini?",
+      "s": "Beri 5 bintang di Play Store — gratis, 10 detik, membantu kami sekali.",
+      "cta": "⭐ Beri Bintang",
+      "url": "https://play.google.com/store/apps/details?id=id.arena.petualanghewan&showAllReviews=true"
     }
   ]
 }
