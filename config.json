@@ -6,7 +6,7 @@
     "interstitial_every_rounds": 6,
     "interstitial_max_per_day": 4,
     "rewarded_optional_every_rounds": 3,
-    "native_off": true
+    "native_off": false
   },
   "energy": {
     "regen_minutes": 5,
@@ -19,8 +19,8 @@
     "message": ""
   },
   "force_update": {
-    "active": false,
-    "min_version": "19.27",
+    "active": true,
+    "min_version": "20.1",
     "link_active": true,
     "url": "https://play.google.com/store/apps/details?id=id.arena.petualanghewan"
   },
